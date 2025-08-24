@@ -1,0 +1,106 @@
+/* Общие стили */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #f9f9f9;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Контейнер для всего содержимого */
+body {
+    min-height: 100vh;
+}
+
+/* Основная часть страницы */
+main {
+    flex: 1; /* растягивается и отталкивает футер вниз */
+    padding: 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+/* Шапка */
+header {
+    background: #4a90e2;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+/* Навигация */
+nav {
+    background: #333;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 6px 10px;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+nav a:hover {
+    background: #555;
+}
+
+/* Списки */
+main ul {
+    list-style-type: "📌 ";
+    padding-left: 20px;
+}
+
+main li {
+    margin-bottom: 8px;
+}
+
+/* Галерея */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.gallery img {
+    width: 100px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+}
+
+/* Подвал */
+footer {
+    background: #eee;
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+    color: #555;
+}
+/* Фотографии событий */
+.event img {
+    max-width: 300px; /* уменьшенный размер */
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 10px;
+}
